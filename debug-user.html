@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug User Data</title>
+</head>
+<body>
+    <h1>Debug User Data</h1>
+    <div id="output"></div>
+    
+    <script>
+        const output = document.getElementById('output');
+        
+        // Check localStorage
+        const tokens = localStorage.getItem('saloMind_auth_tokens');
+        const user = localStorage.getItem('saloMind_user_data');
+        const userId = localStorage.getItem('saloMind_user_id');
+        
+        output.innerHTML = `
+            <h2>LocalStorage Data:</h2>
+            <p><strong>Tokens:</strong> ${tokens || 'null'}</p>
+            <p><strong>User:</strong> ${user || 'null'}</p>
+            <p><strong>User ID:</strong> ${userId || 'null'}</p>
+            
+            <h2>Parsed Data:</h2>
+            <p><strong>Parsed Tokens:</strong> ${tokens ? JSON.stringify(JSON.parse(tokens), null, 2) : 'null'}</p>
+            <p><strong>Parsed User:</strong> ${user ? JSON.stringify(JSON.parse(user), null, 2) : 'null'}</p>
+        `;
+    </script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #0b1e3d;
+  background-color: #f4f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f4f6fb;
+  line-height: 1.6;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Gentle focus styles for better accessibility */
+*:focus {
+  outline: 2px solid #d7f6ea;
+  outline-offset: 2px;
+}
+
+/* Smooth transitions for interactive elements */
+button, input, select, textarea {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Gentle animations for loading states */
+@keyframes gentlePulse {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.gentle-pulse {
+  animation: gentlePulse 2s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.02);
+    opacity: 1;
+  }
+}
+
+.breathe {
+  animation: breathe 4s ease-in-out infinite;
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.gentle-float {
+  animation: gentleFloat 3s ease-in-out infinite;
+}
+
+/* Calming gradient backgrounds */
+.calming-gradient {
+  background: linear-gradient(135deg, #f4f6fb 0%, #e3edff 50%, #d7f6ea 100%);
+}
+
+.wellness-gradient {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 25%, #e2e8f0 50%, #d7f6ea 75%, #e3edff 100%);
+}
+
+/* Soft shadow utilities */
+.soft-shadow {
+  box-shadow: 0 4px 20px rgba(15, 30, 61, 0.04);
+}
+
+.soft-shadow-lg {
+  box-shadow: 0 10px 40px rgba(15, 30, 61, 0.08);
+}
+
+.gentle-hover {
+  transition: all 0.3s ease;
+}
+
+.gentle-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(15, 30, 61, 0.12);
+}
+
+/* Supportive messaging styles */
+.supportive-message {
+  background: linear-gradient(135deg, rgba(215, 246, 234, 0.3) 0%, rgba(227, 237, 255, 0.3) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Gentle validation feedback */
+.gentle-error {
+  background: linear-gradient(135deg, rgba(254, 242, 242, 0.8) 0%, rgba(255, 245, 245, 0.6) 100%);
+  border: 1px solid rgba(252, 165, 165, 0.3);
+  color: #dc2626;
+}
+
+.gentle-success {
+  background: linear-gradient(135deg, rgba(240, 253, 244, 0.8) 0%, rgba(247, 254, 231, 0.6) 100%);
+  border: 1px solid rgba(134, 239, 172, 0.3);
+  color: #059669;
+}
+
+/* Calm spinner for loading states */
+.calm-spinner {
+  border: 3px solid rgba(148, 163, 184, 0.2);
+  border-top: 3px solid #64748b;
+  border-radius: 50%;
+  animation: gentleSpin 2s linear infinite;
+}
+
+@keyframes gentleSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Soft glow effect for important buttons */
+.soft-glow {
+  box-shadow: 0 0 20px rgba(15, 30, 61, 0.1);
+}
+
+.soft-glow:hover {
+  box-shadow: 0 0 30px rgba(15, 30, 61, 0.15);
+}
+
+/* Mental health focused form styling */
+.wellness-form input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.wellness-form input[type="range"]::-webkit-slider-track {
+  background: #e2e8f0;
+  height: 8px;
+  border-radius: 4px;
+}
+
+.wellness-form input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #0f172a;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.wellness-form input[type="range"]::-webkit-slider-thumb:hover {
+  background: #334155;
+  transform: scale(1.1);
+}
+
+.wellness-form input[type="range"]:focus::-webkit-slider-thumb {
+  box-shadow: 0 0 0 3px rgba(215, 246, 234, 0.5);
+}
+
+/* Firefox range styling */
+.wellness-form input[type="range"]::-moz-range-track {
+  background: #e2e8f0;
+  height: 8px;
+  border-radius: 4px;
+  border: none;
+}
+
+.wellness-form input[type="range"]::-moz-range-thumb {
+  background: #0f172a;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.wellness-form input[type="range"]::-moz-range-thumb:hover {
+  background: #334155;
+  transform: scale(1.1);
+}

@@ -1,0 +1,123 @@
+/* Calming hero wave animation */
+.hero-wave {
+  isolation: isolate;
+  position: relative;
+}
+
+.hero-wave::before,
+.hero-wave::after {
+  animation: calmWave 20s ease-in-out infinite;
+  border-radius: 999px;
+  content: '';
+  filter: blur(80px);
+  height: 240px;
+  left: 50%;
+  position: absolute;
+  transform: translateX(-50%);
+  width: 220%;
+  z-index: -1;
+}
+
+.hero-wave::before {
+  background: radial-gradient(circle, rgba(137, 185, 255, 0.4), transparent 70%);
+  top: -60px;
+}
+
+.hero-wave::after {
+  animation-duration: 25s;
+  animation-delay: -5s;
+  background: radial-gradient(circle, rgba(215, 246, 234, 0.5), transparent 65%);
+  top: 140px;
+}
+
+@keyframes calmWave {
+  0%, 100% {
+    transform: translateX(-50%) scale(0.98);
+    opacity: 0.6;
+  }
+  33% {
+    transform: translateX(-50%) scale(1.02);
+    opacity: 0.8;
+  }
+  66% {
+    transform: translateX(-50%) scale(1.01);
+    opacity: 0.7;
+  }
+}
+
+/* Gentle breathing animation for wellness elements */
+.breathe {
+  animation: breathe 4s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.02);
+    opacity: 1;
+  }
+}
+
+/* Soft glow effect for important elements */
+.soft-glow {
+  box-shadow: 0 0 20px rgba(215, 246, 234, 0.3);
+}
+
+.soft-glow:hover {
+  box-shadow: 0 0 30px rgba(215, 246, 234, 0.5);
+}
+
+/* Calming progress animation */
+.progress-fill {
+  background: linear-gradient(90deg, #0f172a 0%, #334155 50%, #475569 100%);
+  background-size: 200% 100%;
+  animation: progressShimmer 3s ease-in-out infinite;
+}
+
+@keyframes progressShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Gentle hover effects */
+.gentle-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gentle-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(15, 30, 61, 0.1);
+}
+
+/* Wellness form specific styling */
+.wellness-form {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(244, 246, 251, 0.9) 100%);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Supportive message styling */
+.supportive-message {
+  background: linear-gradient(135deg, rgba(215, 246, 234, 0.2) 0%, rgba(227, 237, 255, 0.2) 100%);
+  border-left: 4px solid #d7f6ea;
+}
+
+/* Calming loading spinner */
+.calm-spinner {
+  border: 3px solid rgba(15, 23, 42, 0.1);
+  border-top: 3px solid #0f172a;
+  border-radius: 50%;
+  animation: calmSpin 1.5s linear infinite;
+}
+
+@keyframes calmSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
